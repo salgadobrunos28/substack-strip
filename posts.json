@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-04T22:38:13.203Z",
+  "updated": "2026-12-06T18:00:43.839Z",
   "source": "https://ecologiesofcare.substack.com/feed",
   "posts": [
+    {
+      "title": "A Place for Birds",
+      "summary": "Myth: designing buildings for other species is a new idea.",
+      "url": "https://ecologiesofcare.substack.com/p/a-place-for-birds",
+      "date": "2026-12-06T15:02:03.000Z",
+      "author": "Daniela Calciu",
+      "type": "article",
+      "image": "https://substackcdn.com/image/fetch/w_600,h_450,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf2b138b-a3d7-4455-bd56-f9f414a54e8c_2048x1536.png",
+      "imageOriginal": "https://substack-post-media.s3.amazonaws.com/public/images/cf2b138b-a3d7-4455-bd56-f9f414a54e8c_2048x1536.png",
+      "logo": false
+    },
     {
       "title": "If you had to start a circular plan for a city from scratch, where would you begin?",
       "summary": "Notes from a CCRI webinar on how cities and regions organise for the circular economy",
@@ -121,17 +132,6 @@
       "type": "article",
       "image": "https://substackcdn.com/image/fetch/w_600,h_450,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4086d43-31c7-4cec-8e4b-214009a64068_2560x1928.jpeg",
       "imageOriginal": "https://substack-post-media.s3.amazonaws.com/public/images/e4086d43-31c7-4cec-8e4b-214009a64068_2560x1928.jpeg",
-      "logo": false
-    },
-    {
-      "title": "Webinar (02 Dec) - Breaking silos, from European circular economy policy to local practice",
-      "summary": "Circular Cities and Regions Initiative (CCRI)- CoP - one of our researchers will give a talk",
-      "url": "https://ecologiesofcare.substack.com/p/webinar-02-dec-breaking-silos-from",
-      "date": "2026-11-23T10:02:56.000Z",
-      "author": "Wendy Wuyts",
-      "type": "article",
-      "image": "https://substackcdn.com/image/fetch/w_600,h_450,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62fa46f6-25ad-4424-a072-4ccc63c12893_2032x1074.png",
-      "imageOriginal": "https://substack-post-media.s3.amazonaws.com/public/images/62fa46f6-25ad-4424-a072-4ccc63c12893_2032x1074.png",
       "logo": false
     }
   ]
