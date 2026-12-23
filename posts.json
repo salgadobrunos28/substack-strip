@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-12T02:38:17.402Z",
+  "updated": "2026-12-23T10:30:07.040Z",
   "source": "https://ecologiesofcare.substack.com/feed",
   "posts": [
+    {
+      "title": "Dutch Natureculture - Episode 1 – The Reeds",
+      "summary": "Stories about Almere’s native species.",
+      "url": "https://ecologiesofcare.substack.com/p/dutch-natureculture-episode-1-the",
+      "date": "2026-12-21T17:48:43.000Z",
+      "author": "Ecologies of Care",
+      "type": "article",
+      "image": "https://substackcdn.com/image/fetch/w_600,h_450,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff524eba8-cbb7-4e6b-b062-e53755072a94_1336x969.jpeg",
+      "imageOriginal": "https://substack-post-media.s3.amazonaws.com/public/images/f524eba8-cbb7-4e6b-b062-e53755072a94_1336x969.jpeg",
+      "logo": false
+    },
     {
       "title": "What we carry home from Brezoi",
       "summary": "An autumn return for the Orchard Festival, and the encounters, questions and gifts that accompany us afterwards.",
@@ -121,17 +132,6 @@
       "type": "article",
       "image": "https://substackcdn.com/image/fetch/w_600,h_450,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdca29c9d-99b1-48f7-b023-95c38cecea74_2000x1625.png",
       "imageOriginal": "https://substack-post-media.s3.amazonaws.com/public/images/dca29c9d-99b1-48f7-b023-95c38cecea74_2000x1625.png",
-      "logo": false
-    },
-    {
-      "title": "Case#2: Europe’s first National Park City - with Climate Mayors & Otters",
-      "summary": "Early October, we visited Breda as part of CoP -social impact of circular economy. This case features entangled multiple ecologies of care (soft policies, commoning, social circular foundation).",
-      "url": "https://ecologiesofcare.substack.com/p/case2-europes-first-national-park",
-      "date": "2026-11-28T11:00:53.000Z",
-      "author": "Wendy Wuyts",
-      "type": "article",
-      "image": "https://substackcdn.com/image/fetch/w_600,h_450,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a8ed76f-2350-4261-8fbc-424832edac00_4032x3024.jpeg",
-      "imageOriginal": "https://substack-post-media.s3.amazonaws.com/public/images/5a8ed76f-2350-4261-8fbc-424832edac00_4032x3024.jpeg",
       "logo": false
     }
   ]
